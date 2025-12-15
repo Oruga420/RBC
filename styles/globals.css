@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  --blue-900: #0e2c62;
+  --blue-700: #1f4fa1;
+  --blue-500: #4da6ff;
+  --blue-200: #d8ebff;
+  --blue-100: #f3f8ff;
+  --ink: #0f172a;
+  --muted: #4b5563;
+  --border: #dbeafe;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 10% 10%, rgba(77, 166, 255, 0.08), transparent 30%),
+    radial-gradient(circle at 90% 20%, rgba(14, 44, 98, 0.08), transparent 30%),
+    #ffffff;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+}
